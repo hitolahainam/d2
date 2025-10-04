@@ -1,0 +1,5 @@
+{
+  "name": "HueBooks - Bookstore",
+  "description": "A fully client-side bookstore application built with React and Tailwind CSS. It uses localStorage for all dynamic data, including products, users, cart, and orders, enabling a complete static site experience that can be run locally.",
+  "requestFramePermissions": []
+}

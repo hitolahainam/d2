@@ -1,0 +1,8 @@
+
+[
+  { "id": "cong-nghe", "name": "Công nghệ" },
+  { "id": "kinh-te", "name": "Kinh tế" },
+  { "id": "ky-nang", "name": "Kỹ năng" },
+  { "id": "van-hoc", "name": "Văn học" },
+  { "id": "thieu-nhi", "name": "Thiếu nhi" }
+]
